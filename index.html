@@ -142,7 +142,7 @@ function cards(){var ps=document.querySelectorAll("p");for(var i=0;i<ps.length;i
 function isVis(el){var r=el.getBoundingClientRect();if(r.width<4||r.height<4)return false;var st=getComputedStyle(el);return st.display!=="none"&&st.visibility!=="hidden"&&st.opacity!=="0"}
 function candidates(){
 var els=Array.prototype.slice.call(document.querySelectorAll("button,input[type=range],select,a[href],[role=button]"));
-els=els.filter(function(el){return !el.disabled&&isVis(el)});
+els=els.filter(function(el){return !el.disabled&&isVis(el)&&!(el.getAttribute&&el.getAttribute("aria-label")==="バージョン情報")});
 var mods=Array.prototype.slice.call(document.querySelectorAll("[class*='inset-0']")).filter(function(m){
 if(!isVis(m))return false;var cn=m.className||"";if(typeof cn!=="string")return false;
 if(cn.indexOf("bg-black")<0&&cn.indexOf("bg-[#")<0)return false;
@@ -152,7 +152,7 @@ return els}
 function setFocus(el){
 if(focusEl&&focusEl!==el){focusEl.style.outline="";focusEl.style.outlineOffset=""}
 focusEl=el;
-if(el){el.style.outline="3px solid #ffc94d";el.style.outlineOffset="2px";
+if(el){el.style.outline="3px solid #ffc94d";el.style.outlineOffset="0px";
 var r=el.getBoundingClientRect();lastCenter={x:r.left+r.width/2,y:r.top+r.height/2};
 if(el.scrollIntoView)el.scrollIntoView({block:"nearest",inline:"nearest"})}}
 function clearFocus(){if(focusEl){focusEl.style.outline="";focusEl.style.outlineOffset=""}focusEl=null}
@@ -232,7 +232,7 @@ if(cs.length){
 if(lastState!=="levelup")sel=0;
 if(pressed(12)||(ay<-0.5&&!prev[100]))sel=(sel+cs.length-1)%cs.length;
 if(pressed(13)||(ay>0.5&&!prev[101]))sel=(sel+1)%cs.length;
-cs.forEach(function(c,j){c.style.outline=j===sel?"3px solid #ffc94d":"";c.style.outlineOffset=j===sel?"2px":""});
+cs.forEach(function(c,j){c.style.outline=j===sel?"3px solid #ffc94d":"";c.style.outlineOffset=j===sel?"0px":""});
 if(pressed(0)){var c=cs[sel];cs.forEach(function(x){x.style.outline=""});c.click()}
 }
 }else if(menuMode){
