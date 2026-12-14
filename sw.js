@@ -1,5 +1,5 @@
 // BEAST//NEXUS - GitHub Pages edition service worker
-const CACHE_NAME = 'beast-nexus-v2.10.0';
+const CACHE_NAME = 'beast-nexus-v3.0.0';
 const PRECACHE = [
  "index.html",
  "apple-touch-icon.png",
@@ -75,6 +75,11 @@ const PRECACHE = [
  "assets/art-lizard-beta5-s1-f1.png",
  "assets/art-lizard-gamma5-s1-f1.png",
  "assets/art-logo-gf12e5kj-s1.png",
+ "assets/art-master-body6.png",
+ "assets/art-master-cannon-l6.png",
+ "assets/art-master-cannon-r6.png",
+ "assets/art-master-wing-l6.png",
+ "assets/art-master-wing-r6.png",
  "assets/art-neoblaze-s1.png",
  "assets/art-neoelekis-move-s1.png",
  "assets/art-neoelekis-s1.png",
@@ -127,6 +132,7 @@ const PRECACHE = [
  "assets/art-wolf-gamma5-f1.png",
  "assets/bgm-boss-s2.mp3",
  "assets/bgm-boss.mp3",
+ "assets/bgm-chamber.mp3",
  "assets/bgm-circuit.mp3",
  "assets/bgm-ending.mp3",
  "assets/bgm-finalboss1.mp3",
