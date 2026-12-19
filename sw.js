@@ -1,5 +1,5 @@
 // BEAST//NEXUS - GitHub Pages edition service worker
-const CACHE_NAME = 'beast-nexus-v3.2.0';
+const CACHE_NAME = 'beast-nexus-v3.3.0';
 const PRECACHE = [
  "index.html",
  "apple-touch-icon.png",
@@ -158,9 +158,9 @@ const PRECACHE = [
  "assets/icon-dragon-red-s1.png",
  "assets/icon-gold-e4ymfanv-s1.png",
  "assets/icon-nuko-chip-s1.png",
- "assets/icon-stone-efzbmf2q-s1.png"
+ "assets/icon-stone-efzbmf2q-s1.png",
+ "assets/op-sentai-540x960.mp4",
 ];
-
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
