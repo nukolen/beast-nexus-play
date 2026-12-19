@@ -1,5 +1,5 @@
 // BEAST//NEXUS - GitHub Pages edition service worker
-const CACHE_NAME = 'beast-nexus-v3.1.0';
+const CACHE_NAME = 'beast-nexus-v3.2.0';
 const PRECACHE = [
  "index.html",
  "apple-touch-icon.png",
