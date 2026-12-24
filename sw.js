@@ -1,5 +1,5 @@
 // BEAST//NEXUS - GitHub Pages edition service worker
-const CACHE_NAME = 'beast-nexus-v3.3.0';
+const CACHE_NAME = 'beast-nexus-v3.4.0';
 const PRECACHE = [
  "index.html",
  "apple-touch-icon.png",
@@ -8,9 +8,16 @@ const PRECACHE = [
  "assets/art-archcore-purple7.png",
  "assets/art-archcore-red7.png",
  "assets/art-bat-v0ysk8ff-s1.png",
+ "assets/art-boss7-form1-g2.png",
+ "assets/art-boss7-form2-g2.png",
+ "assets/art-boss7-form3-body-g2.png",
+ "assets/art-boss7-hand-l-g2.png",
+ "assets/art-boss7-hand-r-g2.png",
  "assets/art-cerberus-body5.png",
  "assets/art-cerberus-hand-a5.png",
  "assets/art-cerberus-hand-b5.png",
+ "assets/art-chaos-core7.png",
+ "assets/art-chaos-key7.png",
  "assets/art-chara2-dcw7k8s7.png",
  "assets/art-chara2-walk-1-ap2th47t-s1.png",
  "assets/art-chara2-walk-2-hzjct315-s1.png",
@@ -22,6 +29,8 @@ const PRECACHE = [
  "assets/art-chara3-walk-3-n11zt0k1-s1.png",
  "assets/art-chara3-walk-4-7s9admqr-s1.png",
  "assets/art-chimera-boss4.png",
+ "assets/art-crystal-big7.png",
+ "assets/art-crystal-drop7.png",
  "assets/art-crystal-shot-kx0ev6af-s1.png",
  "assets/art-darkorb-s1.png",
  "assets/art-dragon-boss-v2.png",
@@ -84,6 +93,7 @@ const PRECACHE = [
  "assets/art-master-cannon-r6.png",
  "assets/art-master-wing-l6.png",
  "assets/art-master-wing-r6.png",
+ "assets/art-minion7.png",
  "assets/art-neoblaze-s1.png",
  "assets/art-neoelekis-move-s1.png",
  "assets/art-neoelekis-s1.png",
@@ -108,6 +118,7 @@ const PRECACHE = [
  "assets/art-tile-ice-gsc01t1m-s1.jpg",
  "assets/art-tile-lab5-s1.jpg",
  "assets/art-tile-stones-wq0gs163-s1.jpg",
+ "assets/art-tile-void7.jpg",
  "assets/art-tile-volcano-e940cv1t-s1.jpg",
  "assets/art-vein-crystal-4k580xa1-s1.png",
  "assets/art-vein-gold-ckmzzfwh-s1.png",
@@ -139,6 +150,8 @@ const PRECACHE = [
  "assets/bgm-chamber.mp3",
  "assets/bgm-circuit.mp3",
  "assets/bgm-ending.mp3",
+ "assets/bgm-finalboss-s2-12.mp3",
+ "assets/bgm-finalboss-s2-3.mp3",
  "assets/bgm-finalboss1.mp3",
  "assets/bgm-finalboss2.mp3",
  "assets/bgm-icecave.mp3",
@@ -159,7 +172,7 @@ const PRECACHE = [
  "assets/icon-gold-e4ymfanv-s1.png",
  "assets/icon-nuko-chip-s1.png",
  "assets/icon-stone-efzbmf2q-s1.png",
- "assets/op-sentai-540x960.mp4",
+ "assets/op-sentai-540x960.mp4"
 ];
 self.addEventListener('install', (event) => {
   event.waitUntil(
